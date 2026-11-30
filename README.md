@@ -1,4 +1,4 @@
-Hi! I'm Edgar, I'm currently looking for a job involving computers or anything else that can be programmed. I just graduated a computer science engineering degree at Polytech Grenoble[^1] and a software engineering master's degree at ÉTS Montréal (as a double diploma).
+Hi! I'm Edgar, I'm currently emplyed as a fullstack developper at Sopra Steria. I just graduated a computer science engineering degree at Polytech Grenoble[^1] and a software engineering master's degree at ÉTS Montréal (as a double diploma).
 
 [^1]: Information on the curriculum:
       🇬🇧 https://polytech.grenoble-inp.fr/medias/fichier/info-anglais-2-_1688983286603-pdf
